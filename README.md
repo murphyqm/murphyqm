@@ -4,6 +4,7 @@ I'm Maeve/Méaḋḃ (she/her), a freelance research software engineer and resea
 
 Have you come looking for presentation slides? You can find them [here](https://murphyqm.github.io/slides/).
 
+- My current focus is the [Safer Parks Dashboard](https://safer-parks.github.io), an open data dashboard to bring a research-backed gendered lens to urban design of Parks and public spaces
 - 🔭 I have a PhD in planetary science, where I modelled early-Solar System planetesimals using Python, and tied these models to geochemical and microstructural analyses of meteorites. See some of my publications/research outputs here:
   - [Interactive planetary science: explore pallasite cooling](https://pallasite.streamlit.app/)
   - [The Conductive Cooling of Planetesimals With Temperature-Dependent Properties (Murphy Quinlan et al., 2021)](https://doi.org/10.1029/2020JE006726)
@@ -13,8 +14,7 @@ Have you come looking for presentation slides? You can find them [here](https://
 
 
 - 🌱 I’m currently learning more about containerisation using both Docker and Apptainer to support researchers in reproducible computation.
-- 👯 I’m collaborating on a number of projects supporting webapps developed both with Python/Dash and R/RShiny, deployed with Azure: [Priority Places for Food Index](https://priorityplaces.cdrc.ac.uk/); [Nutrient Profile Model Calculator](https://npmcalculator.cdrc.ac.uk/); [nutrientprofiler R package](https://murphyqm.github.io/edits-nutrientprofiler/).
-- 💬 Ask me about research computing: https://bit.ly/arc-help
+- 👯 I collaborated on a number of projects supporting webapps developed both with Python/Dash and R/RShiny, deployed with Azure: [Priority Places for Food Index](https://priorityplaces.cdrc.ac.uk/); [Nutrient Profile Model Calculator](https://npmcalculator.cdrc.ac.uk/); [nutrientprofiler R package](https://murphyqm.github.io/edits-nutrientprofiler/).
 
 # ⚡Avoid DeReLiCT Code
 
