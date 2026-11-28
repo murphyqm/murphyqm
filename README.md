@@ -1,6 +1,6 @@
 ### Dia dhuit! 👋
 
-I'm Maeve/Méaḋḃ (she/her), a research software engineer on the research computing team at the University of Leeds.
+I'm Maeve/Méaḋḃ (she/her), a freelance research software engineer and researcher based in Munich, previously working with the research computing team at the University of Leeds following my PhD in planetary science.
 
 Have you come looking for presentation slides? You can find them [here](https://murphyqm.github.io/slides/).
 
